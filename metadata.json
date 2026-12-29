@@ -1,0 +1,8 @@
+{
+  "name": "Remix Bandar Dash",
+  "description": "A vibrant endless jungle runner where a cheeky monkey dashes for bananas, dodges obstacles, tracks high scores, and races through changing biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
